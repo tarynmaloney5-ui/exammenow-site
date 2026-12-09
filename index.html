@@ -13,6 +13,7 @@
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="draft.css">
 </head>
 <body class="home">
 <main>
@@ -23,36 +24,58 @@
     <nav>
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
+      <a href="#try">Try it</a>
       <a href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
-      <a class="button" href="app/">Open ExamMe</a>
+      <a class="button" href="app/">Make a quiz</a>
     </nav>
   </div>
 </div>
 
-<section class="hero">
+<section class="hero aurora">
   <div class="wrap">
     <div>
-      <span class="eyebrow">For teachers · Android in testing, iPhone coming</span>
-      <h1>Learn it. Test it. <span>Master it.</span></h1>
-      <p class="lede">Type a topic or paste your notes. ExamMe's AI writes the questions, you check and edit them, then share a link or QR code. Students take it in any browser with just a first name, and you see who got what wrong.</p>
+      <span class="eyebrow">Learn it. Test it. Master it.</span>
+      <h1>Type a topic.<br><span class="grad">Get a class quiz.</span></h1>
+      <p class="lede">ExamMe's AI writes the questions in seconds. You check every one, share a link or QR code, and see exactly which questions your class missed. Students just type a first name. No accounts, no app.</p>
       <div class="ctas">
-        <a class="button big" href="testers.html">Get the app</a>
-        <a class="button big ghost" href="app/">Try it in your browser</a>
+        <a class="button big pop" href="app/">Make a quiz now, free <span aria-hidden="true">&rarr;</span></a>
+        <a class="button big ghost" href="testers.html">Get the Android app</a>
       </div>
-      <p class="platforms">Free download with 3 free shared exams, then a one-time $2.99 unlock. No student accounts.</p>
+      <p class="platforms"><b>3 shared exams free</b>, then a one-time $2.99. No subscription, ever.</p>
     </div>
 
-    <div class="try">
-      <div class="phone live">
-        <div class="screen">
-          <iframe src="app/" title="ExamMe, the real app" loading="eager"></iframe>
+    <div class="builder" aria-label="Sample: how ExamMe turns a topic into a quiz">
+      <div class="b-head"><span class="dots"><i></i><i></i><i></i></span><span>ExamMe</span><span class="sample">Sample</span></div>
+      <div class="b-body">
+        <label class="b-label">What's the quiz about?</label>
+        <div class="b-input"><span id="bTopic"></span><i class="caret"></i></div>
+        <div class="b-chips" id="bChips">
+          <button data-i="0">Photosynthesis</button><button data-i="1">Fractions</button><button data-i="2">The water cycle</button><button data-i="3">World War I</button>
+        </div>
+        <div class="b-go" id="bGo">Write my quiz</div>
+        <ol class="b-qs" id="bQs"></ol>
+        <div class="b-share" id="bShare">
+          <svg viewBox="0 0 21 21" class="qr" id="bQr" aria-hidden="true"></svg>
+          <div><b>Shared with your class</b><span id="bJoined">0 students joined</span></div>
+        </div>
+        <div class="b-res" id="bRes">
+          <b>Reteach this one:</b>
+          <div class="bar"><span>Q1</span><i style="--w:88%"></i><em>88%</em></div>
+          <div class="bar miss"><span>Q2</span><i style="--w:41%"></i><em>41%</em></div>
+          <div class="bar"><span>Q3</span><i style="--w:79%"></i><em>79%</em></div>
         </div>
       </div>
-      <p class="tryhint"><span class="dot"></span>This is the real app. Tap around and start an exam. <a href="app/" target="_blank" rel="noopener">Open full screen</a></p>
     </div>
   </div>
 </section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Biology</span><span>Fractions</span><span>The French Revolution</span><span>Spanish verbs</span><span>Plate tectonics</span><span>Shakespeare</span><span>Chemical bonds</span><span>Times tables</span><span>Ancient Egypt</span><span>Your own notes</span>
+    <span>Biology</span><span>Fractions</span><span>The French Revolution</span><span>Spanish verbs</span><span>Plate tectonics</span><span>Shakespeare</span><span>Chemical bonds</span><span>Times tables</span><span>Ancient Egypt</span><span>Your own notes</span>
+  </div>
+</div>
 
 <section class="band alt" id="how">
   <div class="wrap">
@@ -60,10 +83,10 @@
     <h2>From topic to class results in four steps.</h2>
     <p class="sub">One box to start, a quick check, and results you can act on the same day.</p>
     <ol class="steps">
-      <li><b>Write</b><span>Type a topic, pick 5 to 20 questions and a level, and paste your own notes if you like.</span></li>
-      <li><b>Check</b><span>Read every question and fix anything. AI can make mistakes, so nothing is shared until you approve it.</span></li>
-      <li><b>Share</b><span>Send the link or show the QR code. Students open it in a browser and type their first name.</span></li>
-      <li><b>See results</b><span>Scores for each student and the questions most of the class missed, so you know what to reteach.</span></li>
+      <li class="reveal"><b>Write</b><span>Type a topic, pick 5 to 20 questions and a level, and paste your own notes if you like.</span></li>
+      <li class="reveal"><b>Check</b><span>Read every question and fix anything. AI can make mistakes, so nothing is shared until you approve it.</span></li>
+      <li class="reveal"><b>Share</b><span>Send the link or show the QR code. Students open it in a browser and type their first name.</span></li>
+      <li class="reveal"><b>See results</b><span>Scores for each student and the questions most of the class missed, so you know what to reteach.</span></li>
     </ol>
   </div>
 </section>
@@ -71,38 +94,74 @@
 <section class="band" id="features">
   <div class="wrap">
     <p class="kicker">Features</p>
-    <h2>Built for busy teachers.</h2>
+    <h2>Built for teachers with 30 other things to do.</h2>
     <p class="sub">Everything you need for a quick check of understanding, and nothing you don't.</p>
     <div class="grid">
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></div>
         <h3>From your own notes</h3>
         <p>Paste a lesson, handout or textbook page, and questions use only those facts. Or just type a topic.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
         <h3>You approve every question</h3>
         <p>Edit wording, change the right answer, reorder or delete. Nothing reaches students until you share it.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/></svg></div>
         <h3>Link or QR code</h3>
         <p>Post the link in Google Classroom, email or chat, or put the QR code on the board. Students need no app or account.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
         <h3>See what to reteach</h3>
         <p>Every student's score, the class average and the questions most students missed, in the app or on the web.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
         <h3>Marked instantly</h3>
         <p>Multiple choice and true/false are marked the moment students hand in. You choose whether they see the answers.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
         <h3>One price, no subscription</h3>
         <p>3 shared exams free. Then unlock unlimited exams with a one-time $2.99 in-app purchase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band live-try" id="try">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Don't take our word for it</p>
+      <h2>This is the real app. Go ahead, tap it.</h2>
+      <p class="sub" style="margin-bottom:24px">No sign-up, no download. Start an exam right here on the page, or open it full screen on any computer, tablet or phone.</p>
+      <a class="button big" href="app/" target="_blank" rel="noopener">Open ExamMe full screen</a>
+    </div>
+    <div class="try">
+      <div class="phone live">
+        <div class="screen">
+          <iframe src="app/" title="ExamMe, the real app" loading="lazy"></iframe>
+        </div>
+      </div>
+      <p class="tryhint"><span class="dot"></span>Live app, running in your browser</p>
+    </div>
+  </div>
+</section>
+
+<section class="band price">
+  <div class="wrap">
+    <div class="price-card reveal">
+      <div>
+        <p class="kicker">Pricing</p>
+        <h2>One price. Once. That's it.</h2>
+        <p class="sub" style="margin:0">Share 3 exams free. If ExamMe earns a spot in your week, unlock unlimited shared exams for good.</p>
+      </div>
+      <div class="tag">
+        <b>$2.99</b>
+        <span>one-time</span>
+        <ul><li>Not per month</li><li>Not per student</li><li>No ads, ever</li></ul>
       </div>
     </div>
   </div>
@@ -179,11 +238,11 @@
 <section class="band" id="get">
   <div class="wrap">
     <div class="cta">
-      <h2>Make your first class quiz today.</h2>
-      <p>ExamMe is in testing on Android, with iPhone coming. Join the tester team to install the app, share your first 3 exams free, and tell us what works for your class.</p>
+      <h2>Your next quiz is 60 seconds away.</h2>
+      <p>Try it in your browser right now, or join the Android tester team. Your first 3 shared exams are free, and we'd love to hear what works for your class.</p>
       <div class="ctas">
-        <a class="button big" href="testers.html">Join the tester team</a>
-        <a class="button big outline" href="app/">Try it in your browser</a>
+        <a class="button big" href="app/">Make a quiz now</a>
+        <a class="button big outline" href="testers.html">Join the tester team</a>
       </div>
     </div>
   </div>
@@ -194,6 +253,8 @@
 <p>© 2026 ExamMe. All rights reserved. Created by Taryn Maloney.</p>
 </footer>
 
+<a class="mobile-cta" href="app/">Make a quiz now, free &rarr;</a>
 </main>
+<script src="draft.js" defer></script>
 </body>
 </html>
