@@ -175,3 +175,9 @@ section.alt { background: var(--soft); }
 .promise { margin-top: 24px; background: var(--bg); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 14px; padding: 16px 20px; }
 .promise b { display: block; font-size: 17px; margin-bottom: 4px; }
 .promise p { margin: 0; color: var(--muted); font-size: 15px; }
+
+/* tip box in the support section */
+.tipbox { background: var(--bg); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 18px; padding: 24px; }
+.tipbox b { display: block; font-size: 19px; margin-bottom: 4px; }
+.tipbox p { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+.tipbox .fine { margin: 12px 0 0; font-size: 13px; }
